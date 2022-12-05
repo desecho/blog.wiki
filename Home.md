@@ -5,6 +5,7 @@
   - pre-commit
 - makefiles/deps.mk
 - Dockerfile
+  - nginx
 
 # Broken links finder
 
