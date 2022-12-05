@@ -1,3 +1,11 @@
+# Versions to track
+
+- Makefile
+  - hugo
+  - pre-commit
+- makefiles/deps.mk
+- Dockerfile
+
 # Broken links finder
 
 ## Links that are always shown as broken but actually work:
